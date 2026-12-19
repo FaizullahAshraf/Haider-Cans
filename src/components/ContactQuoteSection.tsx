@@ -405,7 +405,7 @@ export const ContactQuoteSection: React.FC<ContactQuoteSectionProps> = ({
 
                 <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <p className="text-xs text-slate-500">
-                    Direct routing to abc@gmail.com &amp; waqarsheikh887@gmail.com
+                    Direct routing to faiziullah.ashraf@gmail.com &amp; waqarsheikh887@gmail.com
                   </p>
                   <button
                     type="submit"
